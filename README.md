@@ -1,9 +1,21 @@
 <h1 align="center">Hi, I'm Andre Williams 👋</h1>
 
-<h3 align="center">AI Engineer & Mobile SaaS Developer · 5+ Years of Experience</h3>
+<h3 align="center">Senior Full Stack Engineer & AI Expert | Machine Learning • Intelligent Applications
+</h3>
 
 <p align="center">
-  I build intelligent, scalable mobile products, turning AI ideas into polished SaaS apps people actually use.
+I am a Senior Full Stack Engineer and AI expert with 6 years of experience designing, building, and
+delivering enterprise web and mobile applications and embedding intelligence into them. My doctoral-level
+study in information technology centered on machine learning, and I apply that foundation to build
+AI-enabled features end to end: framing the problem, preparing data, integrating models behind scalable
+APIs, and delivering them through responsive user interfaces. I pair this with deep full stack expertise in
+JavaScript, React, Node.js, Python, C/C++, SQL, RESTful services, and Linux-based deployment. I have
+applied data-driven and machine learning techniques across three organizations, from enterprise application
+platforms at ADP and Southwest Airlines to mission-critical systems at Northrop Grumman, with hands-on
+strength in system integration, automated testing, and CI/CD across the full software development lifecycle.
+I take a customer-focused approach and translate complex requirements into reliable, intelligent,
+production-ready solutions.
+
 </p>
 
 <p align="center">
